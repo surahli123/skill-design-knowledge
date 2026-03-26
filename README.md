@@ -19,6 +19,7 @@ These are distilled from primary sources (Anthropic engineering blog, practition
 |---|---|---|
 | [Dual-Loop Usage Feedback](designs/dual-loop-usage-feedback.md) | APPROVED | Usage-driven feedback loop (voice/style) alongside eval-driven improvement (accuracy) |
 | [AutoRefine v2 Feedback Spine](designs/autorefine-v2-feedback-spine.md) | APPROVED | Two-phase improvement loop: build the scorer (Gulfs 1-2), then optimize (Gulf 3) |
+| [SMA v2 Skill Architecture](designs/sma-v2-skill-architecture.md) | ENG + CEO REVIEWED | Refactoring a production 6-layer search metric agent into modular skills — skill as interface, scripts as backbone |
 
 ## How to Use
 
